@@ -2,7 +2,7 @@ Welcome to the Mystic Whip Wiki. This is an Electrical Engineering senior design
 
 ## Our Project
 The Mystic Whip is a powerful tool that creates destruction in its wake, and is impenetrable to damage. The whip is a sleek device with a comfortable handle,and has colorful lights in the whip. The Mystic Whip demands excellence from its user in order to unleash its powerful spells. More information on the technical requirements of this project can be found [here](http://ecen4013.okstate.edu/docs/project2/sp2015/Mystic%20Whip.pdf).
-[Mage System](http://mage.okstate.edu/)
+[](http://mage.okstate.edu/)
 
 ![Project Logo](http://i.imgur.com/M7XN1jJ.png)
 
