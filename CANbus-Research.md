@@ -5,10 +5,10 @@ For our project we will likely be using the ATmega328P which will require that w
 
 For our primary approach I will use the MCP25625 which is a CAN controller with a built in CAN transceiver. It is advantageous to go with the MCP25625 due to the built in transceiver which will help reduce the board space necessary to implement the CAN bus protocol in our project.
 
-![]http://i.imgur.com/FmMSltu.png)
+![](http://i.imgur.com/FmMSltu.png)
 ----
 
-==Alternate Approach==
+##Alternate Approach
 ![](http://i.imgur.com/WuSinwA.png)
 
 The alternative CAN controller I have chosen for our project is the MCP2515. This controller was chosen based on the observation that the MCP2515 was often chosen when a stand-alone CAN controller was needed for a project. This controller also has low power consumption and is relatively inexpensive. The controller will communicate to the MCU via industry standard Serial Peripheral Interface (SPI).
