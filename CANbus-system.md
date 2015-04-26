@@ -10,6 +10,6 @@ CANbus is the communication protocol that allows us to connect to the MAGE serve
 
 For more detailed information about the CANbus system, see the CANbus research and prototyping pages.
 
-=[CANbusResearch Research]=
+[CANbus Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/CANbus-Research
 
-=[CANbusPrototyping Prototyping]=
+[CANbus Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/CANbus-Research
