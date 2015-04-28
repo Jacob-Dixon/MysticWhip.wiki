@@ -13,11 +13,11 @@ The D504B was the only other driver I could find with similar functionality. It 
 
 | Type | Min | Typical | Max | Units | Size |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Supply Voltage | 2.7 |   | 5.5 | V |
-| Input Supply Current |   | 350 | 900 | uA |
-| P->P Voltage | 66 |   | 320 | V |
-| Input Logic Low |   |   | 0.5 | V |
-| Input Logic High | 1.5 |   |   |  | V |
+| Supply Voltage | 2.7 | Not Listed | 5.5 | V |
+| Input Supply Current | Not Listed | 350 | 900 | uA |
+| P->P Voltage | 66 | Not Listed | 320 | V |
+| Input Logic Low | Not Listed | Not Listed | 0.5 | V |
+| Input Logic High | 1.5 | Not Listed  | Not Listed | Not Listed | V |
 
 [http://datasheets.maximintegrated.com/en/ds/MAX14521E.pdf Datasheet]
 
@@ -25,7 +25,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 
 | Type | Min | Typical | Max | Units |
 | ------------- | ------------- | ------------- | ------------- |
-| Supply Voltage | 2.1 |   | 5.0 | V |
+| Supply Voltage | 2.1 | Not Listed | 5.0 | V |
 | Supply Current | 0 | 37 | 35 | mA |
 | P->P Voltage | 170 | 190 | 220 | V |
 
@@ -44,19 +44,19 @@ The Polar Light 3 EL wire is the first choice because of its superior brightness
 The SVL-01S was not chosen because it does not provide the greatest brightness, which is necessary for us. We want the brightest EL wire. Also, the distributor for this product does not offer as wide a variety of colors as the distributor for the Polar Light 3.
 
 ####Polar Light 3: Electrical Characteristics
-|   | Min | Typical | Max | Units |
+| Type | Min | Typical | Max | Units |
 | ------------- | ------------- | ------------- | ------------- |
-| Input Voltage | 40 |   | 110 | VAC |
-| Input Frequency | 400 |   | 3000 | Hz |
-| Current |   |   | 150 | mA |
+| Input Voltage | 40 | Not Listed | 110 | VAC |
+| Input Frequency | 400 | Not Listed | 3000 | Hz |
+| Current | Not Not Listed | 150 | mA |
 
 [http://www.adafruit.com/images/wanyuPL3.pdf Datasheet]
 
 ####SVL-01S: Electrical Characteristics
-|   | Min | Typical | Max | Units |
-| Input Voltage |   |   | 130 | VAC |
-| Input Frequency |   |   | 2000 | Hz |
-| Current |   | 100 |   | mA |
+| Type | Min | Typical | Max | Units |
+| Input Voltage | Not Listed | Not Listed | 130 | VAC |
+| Input Frequency | Not Listed | Not Listed | 2000 | Hz |
+| Current | Not Listed | 100 | Not Listed | mA |
 
 [http://ep.yimg.com/ty/cdn/light-up-clothing/2.3mm.pdf Datasheet]
 
