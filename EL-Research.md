@@ -9,7 +9,7 @@ The MAX14521E is the first choice because of its low cost, low current draw, and
 
 The D504B was the only other driver I could find with similar functionality. It has the ability to manipulate the output voltage through I2C. However, it cannot manipulate the frequencies of the EL lamps through I2C. This would limit design capabilities.
 
-====MAX14521E Electrical Characteristics====
+####MAX14521E Electrical Characteristics
 |   | Min | Typical | Max | Units | Size |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Supply Voltage | 2.7 |   | 5.5 | V |
@@ -20,7 +20,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 
 [http://datasheets.maximintegrated.com/en/ds/MAX14521E.pdf Datasheet]
 
-====Alternative Choice: D504B Electrical Characteristics====
+####Alternative Choice: D504B Electrical Characteristics
 
 |   | Min | Typical | Max | Units |
 | ------------- | ------------- | ------------- | ------------- |
