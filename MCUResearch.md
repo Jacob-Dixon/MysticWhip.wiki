@@ -4,8 +4,8 @@ For the micro-processor unit, we narrowed down the choices to two serious option
 
 | Microprocessor | Manufacturer | Power Consumption (at 5V) | Preformance (at 16 MHz)|Supported Communication Protocols | Price | Datasheet 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| ATmega328p |Atmel|9.5mA|16 MIPS|UART, PWM, SPI, I^2C|$3.43||[http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf Link]|
-|PIC18F25K50|Microchip|7mA|4 MIPS|UART, PWM, SPI, I^2C|$2.96|[http://ww1.microchip.com/downloads/en/DeviceDoc/30684A.pdf Link]|
+| ATmega328p |Atmel|9.5mA|16 MIPS|UART, PWM, SPI, I^2C|$3.43|[Link](http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf)|
+|PIC18F25K50|Microchip|7mA|4 MIPS|UART, PWM, SPI, I^2C|$2.96|[Link](http://ww1.microchip.com/downloads/en/DeviceDoc/30684A.pdf)|
 
 ##Features
 We chose the ATmega over the PIC chip because of performance and ease of programming. Here are the features of the ATmega 328P:
