@@ -34,15 +34,18 @@
 | SCL | Communication with the MCU via I2C | 3.3 V Signal |
 
 | Function Name | Description of expected outputs to function | Input Parameters | Return Value |
+| ---------- | ---------- |  ---------- |  ---------- |
 | State | Sends MCU gesture completed | Should reset to 0 when button is pressed | What gesture was completed |
 
 ##Test Points and Signals
 
-||T.P.  Name||Description of Signal and measurement conditions||Range of Values||
-||Square LED||Light that indicates the square has been made.||On when square completed||
-||Triangle LED||Light that indicates the triangle has been made.||On when triangle completed||
-||Stun LED||Light that indicates when Stun motion has been made.||On when stun completed||
-||Timeout LED||Light that indicates timeout has occurred||On after 5 seconds after gesture||
+| T.P.  Name | Description of Signal and measurement conditions | Range of Values |
+| ---------- | ---------- |  ---------- |
+| Square LED | Light that indicates the square has been made. | On when square completed |
+| Triangle LED | Light that indicates the triangle has been made. | On when triangle completed |
+| Stun LED | Light that indicates when Stun motion has been made. | On when stun completed |
+| Timeout LED | Light that indicates timeout has occurred | On after 5 seconds after gesture |
 
-||Debug Location||Description of signal and debug statement method||Expected outputs.||
-||Step by Step||Has each motion in step to see what motion is not being registered||Serial Write Back||
+| Debug Location | Description of signal and debug statement method | Expected outputs. |
+| ---------- | ---------- |  ---------- |
+| Step by Step | Has each motion in step to see what motion is not being registered | Serial Write Back |
