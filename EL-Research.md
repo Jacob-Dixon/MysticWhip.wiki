@@ -9,10 +9,10 @@ The MAX14521E is the first choice because of its low cost, low current draw, and
 
 The D504B was the only other driver I could find with similar functionality. It has the ability to manipulate the output voltage through I2C. However, it cannot manipulate the frequencies of the EL lamps through I2C. This would limit design capabilities.
 
-##MAX14521E Electrical Characteristics
+####MAX14521E Electrical Characteristics
 
 | Type | Min | Typical | Max | Units | Size |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Supply Voltage | 2.7 | Not Listed | 5.5 | V |
 | Input Supply Current | Not Listed | 350 | 900 | uA |
 | P->P Voltage | 66 | Not Listed | 320 | V |
@@ -24,7 +24,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 ####Alternative Choice: D504B Electrical Characteristics
 
 | Type | Min | Typical | Max | Units |
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Supply Voltage | 2.1 | Not Listed | 5.0 | V |
 | Supply Current | 0 | 37 | 35 | mA |
 | P->P Voltage | 170 | 190 | 220 | V |
@@ -45,7 +45,7 @@ The SVL-01S was not chosen because it does not provide the greatest brightness, 
 
 ####Polar Light 3: Electrical Characteristics
 | Type | Min | Typical | Max | Units |
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Input Voltage | 40 | Not Listed | 110 | VAC |
 | Input Frequency | 400 | Not Listed | 3000 | Hz |
 | Current | Not Not Listed | 150 | mA |
@@ -54,6 +54,7 @@ The SVL-01S was not chosen because it does not provide the greatest brightness, 
 
 ####SVL-01S: Electrical Characteristics
 | Type | Min | Typical | Max | Units |
+------------- | ------------- | 
 | Input Voltage | Not Listed | Not Listed | 130 | VAC |
 | Input Frequency | Not Listed | Not Listed | 2000 | Hz |
 | Current | Not Listed | 100 | Not Listed | mA |
