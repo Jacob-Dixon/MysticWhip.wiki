@@ -19,7 +19,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 | Input Logic Low | Not Listed | Not Listed | 0.5 | V |
 | Input Logic High | 1.5 | Not Listed  | Not Listed | V |
 
-[http://datasheets.maximintegrated.com/en/ds/MAX14521E.pdf Datasheet]
+[Datasheet](http://datasheets.maximintegrated.com/en/ds/MAX14521E.pdf)
 
 ####Alternative Choice: D504B Electrical Characteristics
 
@@ -29,8 +29,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 | Supply Current | 0 | 37 | 35 | mA |
 | P->P Voltage | 170 | 190 | 220 | V |
 
-[http://www.rogerscorp.com/documents/840/durel/DUREL-D504A-EL-Lamp-Driver.aspx Datasheet]
-
+[http://www.rogerscorp.com/documents/840/durel/DUREL-D504A-EL-Lamp-Driver.aspx](Datasheet)
 
 ##The EL Wire
 
@@ -50,7 +49,7 @@ The SVL-01S was not chosen because it does not provide the greatest brightness, 
 | Input Frequency | 400 | Not Listed | 3000 | Hz |
 | Current | Not Not Listed | 150 | Not Listed | mA |
 
-[http://www.adafruit.com/images/wanyuPL3.pdf Datasheet]
+[Datasheet](http://www.adafruit.com/images/wanyuPL3.pdf)
 
 ####SVL-01S: Electrical Characteristics
 | Type | Min | Typical | Max | Units |
@@ -59,7 +58,7 @@ The SVL-01S was not chosen because it does not provide the greatest brightness, 
 | Input Frequency | Not Listed | Not Listed | 2000 | Hz |
 | Current | Not Listed | 100 | Not Listed | mA |
 
-[http://ep.yimg.com/ty/cdn/light-up-clothing/2.3mm.pdf Datasheet]
+[Datasheet](http://ep.yimg.com/ty/cdn/light-up-clothing/2.3mm.pdf)
 
 ##Detailed Block Diagram
 
