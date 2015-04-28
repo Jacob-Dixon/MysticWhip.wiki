@@ -8,5 +8,5 @@ The Microprocessor is the "brain" of our project, as it controls all of the indi
 ## Detailed Information
 For more detailed information about the MCU, see the MCU's research and prototyping pages.
 
-(TBA: Linked Research)
-(TBA: Linked Prototyping)
+##[Linked Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/MCUResearch)
+##[MCU Prototyping](https://github.com/Jacob-Dixon/MysticWhip/wiki/MCUPrototyping)
