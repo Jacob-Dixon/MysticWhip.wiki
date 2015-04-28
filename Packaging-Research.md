@@ -2,6 +2,7 @@
 
 ###Primary Option
 3D printed hollow handle, where the components to our project fit inside.
+
 **Advantages**
  * High Resolution design (can add lots of detail)
  * Lots of flexibility in design, and easy to modify the design
