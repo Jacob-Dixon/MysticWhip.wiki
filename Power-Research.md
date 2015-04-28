@@ -6,7 +6,7 @@ It has a capacity of 3200 mAH which will satisfy the 2 hour battery requirement.
 
 ![](http://i.imgur.com/T0C0mJ7.png)
 
-[http://www.ianker.com/support/79AN7913S-B2A Product Information]
+[Product Information](http://www.ianker.com/support/79AN7913S-B2A)
 
 ###Second Option
 **Aukey mini**
@@ -15,7 +15,7 @@ The Aukey Mini is very similar to the Anker Astro Mini. Its capacity is smaller,
 
 ![](http://i.imgur.com/3FPNMmh.png)
 
-[http://www.aukey.com/product/3000mah-portable-external-battery-pack-aipower Product Information]
+[Product Information](http://www.aukey.com/product/3000mah-portable-external-battery-pack-aipower)
 
 ###Third Option
 **Jackery Bar Portable Charger**
@@ -24,12 +24,13 @@ This is the worst case scenario option. It will provide more than enough output 
 
 ![](http://i.imgur.com/U7r6EUS.png)
 
-[http://www.jackery.com/jackery-bar Product Information]
+[Product Information](http://www.jackery.com/jackery-bar)
 
 ##Regulator Selection
 In my research it came down to two different switching regulators. I chose switching over linear regulators because switching regulators have significantly less power loss than linear regulators. The downsides of switching regulators are the requirement of external components as well as they are more expensive. In the end, the large difference in power loss (over 20%) was reason enough to choose a switching regulator.  I compared the two switching regulators to make my decision.
 
-Pros and Cons of the two switching regulators
+####Pros and Cons of the two switching regulators
+
 | LTC3531 | ISL85415 |
 | ---------- | ---------- |
 | Costs Less | More Efficient |
@@ -46,7 +47,7 @@ It can be manipulated to regulate the 5 V down to 3.3 V. It is reasonably priced
 
 ![](http://i.imgur.com/HaoxZ3Q.png)
 
-[http://cds.linear.com/docs/en/datasheet/3531fb.pdf Datasheet]
+[Datasheet](http://cds.linear.com/docs/en/datasheet/3531fb.pdf)
 
 ###Second Option
 ISL85415 500 mA buck regulator 
@@ -54,4 +55,4 @@ It can be manipulated to regulate the 5 V down to 3.3 V. It is reasonably priced
 
 ![](http://i.imgur.com/laZfSTS.png)
 
-[http://www.intersil.com/en/products/power-management/switching-regulators/integrated-fet-regulators/ISL85415.html Datasheet]
+[Datasheet](http://www.intersil.com/en/products/power-management/switching-regulators/integrated-fet-regulators/ISL85415.html)
