@@ -23,6 +23,6 @@ _Weaving leather strips around the whip fiber optic cable_
 
 For more detailed information about packaging, see the corresponding research and prototyping pages.
 
-[Packaging Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/Packaging-Research)
+###[Packaging Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/Packaging-Research)
 
-[Packaging Prototype](https://github.com/Jacob-Dixon/MysticWhip/wiki/Packaging-Prototype)
+###[Packaging Prototype](https://github.com/Jacob-Dixon/MysticWhip/wiki/Packaging-Prototype)
