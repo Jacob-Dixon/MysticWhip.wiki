@@ -18,6 +18,17 @@
 
 ###Software
 
+{|
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
+
 ||Function Name||Discription of expected outputs||Input Parameters||Return Value||
 ||I2C.writeReg(ADDRESS, REGISTER, DATA)||Writes data to the EL Driver.||A byte for the address, a byte for the register, and a byte for data.||void||
 ||I2C.writeRegs(ADDRESS, REGISTER, BUFFER, LENGTH)||Writes data to multiple registers.||A byte for the address, a byte for the starting register, multiple bytes for data, and a byte for the number of registers written to.||void||
