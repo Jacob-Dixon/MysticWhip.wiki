@@ -12,6 +12,6 @@ Our project specifications requres us to send out these MIRP packets at a 90% re
 
 ![](http://i.imgur.com/ZGtR16w.png)
 ***
-###IR Logic Flowchart==
+###IR Logic Flowchart
 
 ![](http://i.imgur.com/qbU2lYK.png)
