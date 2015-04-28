@@ -11,13 +11,13 @@ The D504B was the only other driver I could find with similar functionality. It 
 
 ####MAX14521E Electrical Characteristics
 
-| Type | Min | Typical | Max | Units | Size |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Type | Min | Typical | Max | Units |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Supply Voltage | 2.7 | Not Listed | 5.5 | V |
 | Input Supply Current | Not Listed | 350 | 900 | uA |
 | P->P Voltage | 66 | Not Listed | 320 | V |
 | Input Logic Low | Not Listed | Not Listed | 0.5 | V |
-| Input Logic High | 1.5 | Not Listed  | Not Listed | Not Listed | V |
+| Input Logic High | 1.5 | Not Listed  | Not Listed | V |
 
 [http://datasheets.maximintegrated.com/en/ds/MAX14521E.pdf Datasheet]
 
