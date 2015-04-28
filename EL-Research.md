@@ -48,13 +48,13 @@ The SVL-01S was not chosen because it does not provide the greatest brightness, 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Input Voltage | 40 | Not Listed | 110 | VAC |
 | Input Frequency | 400 | Not Listed | 3000 | Hz |
-| Current | Not Not Listed | 150 | mA |
+| Current | Not Not Listed | 150 | Not Listed | mA |
 
 [http://www.adafruit.com/images/wanyuPL3.pdf Datasheet]
 
 ####SVL-01S: Electrical Characteristics
 | Type | Min | Typical | Max | Units |
-------------- | ------------- | 
+------------- | ------------- | ------------- | ------------- | ------------- |
 | Input Voltage | Not Listed | Not Listed | 130 | VAC |
 | Input Frequency | Not Listed | Not Listed | 2000 | Hz |
 | Current | Not Listed | 100 | Not Listed | mA |
