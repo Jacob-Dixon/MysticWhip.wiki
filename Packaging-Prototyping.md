@@ -1,4 +1,3 @@
 The whip handles needs to be comfortable to hold and at the same time sturdy enough to enable the user to make gestures and fire the spells. For that matter the IR LEDs need to be placed at the right sport so that the whip does not come in the way. The top of the Whip handle has for holes which contain the LEDs and the conical nozzle has a hole on top to allow the EL wires to come out of the handle and shine. The hole for the speaker is placed in a way that when the whip is held in the hands of the user it is never blocked. The back side of the handle provides an easy access to the components inside the handle. The pictures for the above description are provided below.
 
-http://i.imgur.com/usC7Aq5.jpg
-----
+![](http://i.imgur.com/usC7Aq5.jpg)
