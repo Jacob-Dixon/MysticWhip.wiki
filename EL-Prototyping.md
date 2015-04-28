@@ -18,16 +18,11 @@
 
 ###Software
 
-{|
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
+First Header  | Second Header
+------------- | -------------
+Content Cell  | Content Cell
+Content Cell  | Content Cell
+
 
 ||Function Name||Discription of expected outputs||Input Parameters||Return Value||
 ||I2C.writeReg(ADDRESS, REGISTER, DATA)||Writes data to the EL Driver.||A byte for the address, a byte for the register, and a byte for data.||void||
