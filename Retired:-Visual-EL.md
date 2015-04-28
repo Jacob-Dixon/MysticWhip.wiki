@@ -1,5 +1,3 @@
-= Visual System =
-
 The original design of our project called to use EL wire. Unfortunately, the EL driver we used simply did not live up to promised specifications we found in the datasheet. Several issues we ran into during testing were:
 
   * Biggest issue: The el wire is simply too dim to see clearly in normal room light. The light in the room must be darkened to even be able to tell the wire is excited or not.
@@ -9,16 +7,17 @@ The original design of our project called to use EL wire. Unfortunately, the EL 
 
 These 4 issues caused us to abandon the EL wire altogether and go with an alternative plan.
 
-http://i.imgur.com/BmOZimz.jpg
+![](http://i.imgur.com/BmOZimz.jpg)
 
 _EL driver prototype board_
 
-----
+***
 
-==Detailed information==
+##Detailed information
 
 For more detailed information about the Visual component of our project, see the corresponding research and prototyping pages.
 
-=[VisualResearch Research]=
 
-=[VisualPrototyping Prototyping]=
+###[EL Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/EL-Research)
+
+###[EL Prototyping](https://github.com/Jacob-Dixon/MysticWhip/wiki/EL-Prototyping)
