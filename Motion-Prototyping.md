@@ -8,6 +8,7 @@
 ##Hardware and Software Inputs
 
 | Input Name | Discription | Expected Range/Return Value |
+| ---------- | ---------- |  ---------- |
 | Power | Input power for Accelerometer from Regulator | 3.3V |
 | SDA | Communication with the MCU via I2C. MCU Outputs 5V, lowered to 3.3V with resistor. | 3.3V Signal |
 | SCL | Communication with the MCU via I2C | 3.3V Signal |
