@@ -17,19 +17,13 @@
 ||SCL||Receives the MCU’s clock through I^2C||5V square wave clock||
 
 ###Software
-
-First Header  | Second Header
-------------- | -------------
-Content Cell  | Content Cell
-Content Cell  | Content Cell
-
-
-||Function Name||Discription of expected outputs||Input Parameters||Return Value||
-||I2C.writeReg(ADDRESS, REGISTER, DATA)||Writes data to the EL Driver.||A byte for the address, a byte for the register, and a byte for data.||void||
-||I2C.writeRegs(ADDRESS, REGISTER, BUFFER, LENGTH)||Writes data to multiple registers.||A byte for the address, a byte for the starting register, multiple bytes for data, and a byte for the number of registers written to.||void||
-||ELWire.init(ADDRESS)||Initializes code for the driver.||A byte for the address.||void||
-||ELWire.setColor(ELREG2, ELREG3, ELREG4)||Writes desired output voltage for each EL output.||A byte for each EL Wire output. (excluding EL Wire 1)||void||
-||ELWire.setFreq(FREQUENCY)||Writes the operating frequency for all EL wires.||A byte for the EL wire frequency||void||
+| Function Name  | Description of expected outputs | Input Parameters | Return Value |
+| ------------- | ------------- | ------------- | ------------- |
+| I2C.writeReg(ADDRESS, REGISTER, DATA) | Writes data to the EL Driver. | A byte for the address, a byte for the register, and a byte for data. | void |
+| I2C.writeRegs(ADDRESS, REGISTER, BUFFER, LENGTH) | Writes data to multiple registers. | A byte for the address, a byte for the starting register, multiple bytes for data, and a byte for the number of registers written to. | void |
+| ELWire.init(ADDRESS) | Initializes code for the driver. | A byte for the address. | void |
+| ELWire.setColor(ELREG2, ELREG3, ELREG4) | Writes desired output voltage for each EL output. | A byte for each EL Wire output. (excluding EL Wire 1) | void |
+| ELWire.setFreq(FREQUENCY) | Writes the operating frequency for all EL wires. | A byte for the EL wire frequency | void |
 
 ***
 
