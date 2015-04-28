@@ -1,6 +1,6 @@
 ##The EL Driver
 
-| Rank  | Part Name | Price | Pins | Interface | Size |
+| Rank | Part Name | Price | Pins | Interface | Size |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | First Choice | MAX14521E | $5-$10 | 24 | I^2C | 4mm X 4mm |
 | Second Choice | D504B | $50-$80 | 20 | I^2C | 4mm X 4mm |
@@ -11,7 +11,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 
 ####MAX14521E Electrical Characteristics
 
-|   | Min | Typical | Max | Units | Size |
+| Type | Min | Typical | Max | Units | Size |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Supply Voltage | 2.7 |   | 5.5 | V |
 | Input Supply Current |   | 350 | 900 | uA |
@@ -23,7 +23,7 @@ The D504B was the only other driver I could find with similar functionality. It 
 
 ####Alternative Choice: D504B Electrical Characteristics
 
-|   | Min | Typical | Max | Units |
+| Type | Min | Typical | Max | Units |
 | ------------- | ------------- | ------------- | ------------- |
 | Supply Voltage | 2.1 |   | 5.0 | V |
 | Supply Current | 0 | 37 | 35 | mA |
