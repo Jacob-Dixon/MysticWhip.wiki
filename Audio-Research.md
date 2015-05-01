@@ -9,11 +9,12 @@ Details about the research portion of this component in the project will be foun
 
 ####Comparison Table
 ||SOMO-II||Sparkfun Chip||
-||Smaller Footprint||Cheaper (by $5)||
-||Easy to obtain compatable SD card||More Reference Code available||
-||Native.mp3 support|| ||
-||Supports 5v power and signaling|| ||
-|| Supports feedback to micro controller|| ||
+| --------- | ---------- |
+| Smaller Footprint | Cheaper (by $5) |
+| Easy to obtain compatable SD card | More Reference Code available |
+| Native.mp3 support |   |
+| Supports 5v power and signaling |   |
+| Supports feedback to micro controller |   |
 
 ####Detailed specification table
 ||Proudct ID || Manufacturer|| Storage Medium|| Price($) || File Format(s) || Operating Voltage Range (V) || Largest supported Speaker||Datasheet||
