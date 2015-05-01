@@ -17,9 +17,10 @@ Details about the research portion of this component in the project will be foun
 | Supports feedback to micro controller |   |
 
 ####Detailed specification table
-||Proudct ID || Manufacturer|| Storage Medium|| Price($) || File Format(s) || Operating Voltage Range (V) || Largest supported Speaker||Datasheet||
-||SOMO-II||4D Systems||microSD||25.00||.mp3||3.3-5.0||3W 4Ω @5v||[http://www.4dsystems.com.au/productpages/SOMO-II/downloads/SOMO-II_datasheet_R_1_1.pdf Link]||
-||WTV020SD||Spark Fun||microSD||20.00||.ad4||2.7-3.5||0.5W 8Ω @ 3.3v||[http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Widgets/WTV020SD.pdf Link]||
+| Product ID | Manufacturer | Storage Medium | Price($) | File Format(s) | Operating Voltage Range (V) | Largest supported Speaker | Datasheet |
+| ---------- |  ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
+| SOMO-II | 4D Systems | microSD | 25.00 | .mp3 | 3.3-5.0 | 3W 4Ω @5v | [http://www.4dsystems.com.au/productpages/SOMO-II/downloads/SOMO-II_datasheet_R_1_1.pdf Link] |
+| WTV020SD | Spark Fun | microSD | 20.00 | .ad4 | 2.7-3.5 | 0.5W 8Ω @ 3.3v | [http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Widgets/WTV020SD.pdf Link] |
 
 ##Speaker
 I have chosen to use a thin, rectangular speaker because it must fit in the handle of the whip, and then end of the whip will be occupied by the charging port and battery. I have three options for speakers, and they are dependent on which audio controller is used. 
