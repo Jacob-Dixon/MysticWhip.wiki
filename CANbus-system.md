@@ -1,5 +1,3 @@
-## CANbus system
-
 CANbus is the communication protocol that allows us to connect to the MAGE server system. This connection will allow us to relay our game "level" to a centralized tracking system. This system can also keep track of the game points. 
 
 ![CANbus Prototype board](http://i.imgur.com/acEdPOE.jpg)
