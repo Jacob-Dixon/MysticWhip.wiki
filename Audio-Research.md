@@ -8,7 +8,7 @@ Details about the research portion of this component in the project will be foun
 * Backup Plan - Spark Fun Audio-Sound Breakout WTV020SD*
 
 ####Comparison Table
-||SOMO-II||Sparkfun Chip||
+| SOMO-II | Sparkfun Chip |
 | --------- | ---------- |
 | Smaller Footprint | Cheaper (by $5) |
 | Easy to obtain compatable SD card | More Reference Code available |
