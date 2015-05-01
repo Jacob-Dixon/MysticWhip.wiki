@@ -10,6 +10,6 @@ _Motion testing with a dummy handle_
 
 For more detailed information about motion system, please see the research and prototyping pages.
 
-[Motion Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/Motion-Research)
+###[Motion Research](https://github.com/Jacob-Dixon/MysticWhip/wiki/Motion-Research)
 
-[Motion Prototyping](https://github.com/Jacob-Dixon/MysticWhip/wiki/Motion-Prototyping)
+###[Motion Prototyping](https://github.com/Jacob-Dixon/MysticWhip/wiki/Motion-Prototyping)
